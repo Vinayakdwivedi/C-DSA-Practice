@@ -23,6 +23,7 @@ int main(){
     vector<int> arr= {3,2,1,2,6,5,9};
     Solution sol;
     sol.Missing(arr);
+    
        
 
     return 0;
